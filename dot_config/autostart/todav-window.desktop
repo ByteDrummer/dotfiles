@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Todav (window)
+Exec=gapplication launch dev.aperte.Todav
+NoDisplay=true
