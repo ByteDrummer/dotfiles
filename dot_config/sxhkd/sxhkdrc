@@ -156,13 +156,13 @@ XF86AudioMute
 
 #play/pause
 XF86AudioPlay
-  playerctl play-pause --player=spotify,%any
+  playerctl play-pause --player=Feishin,spotify,%any
 
 XF86AudioPrev
-  playerctl previous --player=spotify,%any
+  playerctl previous --player=Feishin,spotify,%any
 
 XF86AudioNext
-  playerctl next --player=spotify,%any
+  playerctl next --player=Feishin,spotify,%any
 
 # Brightness up
 XF86MonBrightnessUp
